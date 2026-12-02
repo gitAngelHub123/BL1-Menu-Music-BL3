@@ -1,0 +1,8 @@
+[project]
+name = "BL1 Menu Music"
+version = "1.0.0"
+authors = [{ name = "Angel" }]
+description = "Plays the Borderlands 1 main menu music in the Borderlands 3 main menu, read from your own Borderlands GOTY Enhanced install."
+
+[tool.sdkmod]
+supported_games = ["BL3"]
