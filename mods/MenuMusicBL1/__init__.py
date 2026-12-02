@@ -288,5 +288,5 @@ def _al_activar(forzar: bool = False) -> None:
             return
 
 
-mod = build_mod(options=[op_activo], hooks=[_cambio_de_mapa, _tick], on_enable=_al_activar,
+mod = build_mod(options=[op_activo], hooks=[_cambio_de_mapa, _tick], on_enable=_al_activar, auto_enable=True,
                 on_disable=lambda: parar(volver=True))

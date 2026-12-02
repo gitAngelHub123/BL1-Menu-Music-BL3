@@ -21,7 +21,7 @@ A mod for **Borderlands 3** made with the [oak Python SDK](https://github.com/bl
 ### Installation
 1. Install the oak SDK.
 2. Copy `MenuMusicBL1.sdkmod` into the game's `sdk_mods` folder.
-3. Start the game, open **Mods** on the main menu and enable **BL1 Menu Music**.
+3. Start the game. The mod is **enabled by default**; you can turn it off in **Mods** on the main menu.
 
 **Linux / Steam Deck:** launch option `WINEDLLOVERRIDES="dsound=n,b" %command%`. GE-Proton9-22 recommended.
 
@@ -48,7 +48,7 @@ Mod para **Borderlands 3** hecho con el [SDK de Python oak](https://github.com/b
 ### Instalación
 1. Instala el SDK oak.
 2. Copia `MenuMusicBL1.sdkmod` en la carpeta `sdk_mods` del juego.
-3. Abre el juego, entra a **Mods** en el menú principal y activa **BL1 Menu Music**.
+3. Abre el juego. El mod viene **activado por defecto**; puedes apagarlo en **Mods** del menú principal.
 
 **Linux / Steam Deck:** opción de lanzamiento `WINEDLLOVERRIDES="dsound=n,b" %command%`. Se recomienda GE-Proton9-22.
 
